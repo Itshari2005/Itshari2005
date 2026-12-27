@@ -161,14 +161,6 @@ A modern, responsive personal portfolio showcasing my technical skills, projects
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Itshari2005&theme=github-compact&color=0D9488&line=0D9488&point=2DD4BF&hide_border=true" alt="GitHub Contribution Activity Graph"/>
-</p>
-
----
-
 ## 🌐 Connect With Me
 
 <p align="center">
