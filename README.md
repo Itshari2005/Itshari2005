@@ -226,10 +226,6 @@ An Android expense management application designed to help users track and organ
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Itshari2005&label=Profile%20Views&color=0D9488&style=flat-square" alt="Profile Views"/>
-</p>
-
-<p align="center">
   <i>Turning ideas into experiences, one line of code at a time.</i>
 </p>
 
