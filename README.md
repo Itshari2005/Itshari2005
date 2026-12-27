@@ -146,40 +146,6 @@ A modern, responsive personal portfolio showcasing my technical skills, projects
   <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Source Code"/>
 </a>
 
-### 🎓 EventFlow
-
-A frontend college event management application designed to simplify event discovery and student participation.
-
-<a href="https://github.com/Itshari2005/EventFlow">
-  <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="EventFlow"/>
-</a>
-
-### 📱 PlanIt
-
-An Android application focused on personal task planning and organization.
-
-**Tech Stack:** Java, XML, Android Studio
-
-<a href="https://github.com/Itshari2005/PlanIt">
-  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="PlanIt"/>
-</a>
-<a href="https://drive.google.com/file/d/1o5imatbYav2dkFkhL0vd0vSNVIzYq4aL/view?usp=sharing">
-  <img src="https://img.shields.io/badge/Watch_Demo-0D9488?style=for-the-badge&logo=googledrive&logoColor=white" alt="PlanIt Demo"/>
-</a>
-
-### 💰 Spendy
-
-An Android expense management application designed to help users track and organize their daily spending.
-
-**Tech Stack:** Java, XML, Android Studio
-
-<a href="https://github.com/Itshari2005/Spendy">
-  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Spendy"/>
-</a>
-<a href="https://drive.google.com/file/d/1VHoMHzFQw9e3H8u2qTEKmMuD_QVhh1KX/view?usp=sharing">
-  <img src="https://img.shields.io/badge/Watch_Demo-0D9488?style=for-the-badge&logo=googledrive&logoColor=white" alt="Spendy Demo"/>
-</a>
-
 ---
 
 ## 📊 GitHub Statistics
