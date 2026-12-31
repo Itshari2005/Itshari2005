@@ -35,7 +35,7 @@ My primary area of interest is **MERN stack development**, where I focus on buil
 - 📱 Experienced in Android application development using Java and XML.
 - 🌱 Continuously learning modern technologies and development practices.
 - 🤝 Former Executive Member of the Software Development Club.
-- 🎓 B.E. Computer Science and Engineering — KPRIET.
+- 🎓 B.E. Computer Science and Engineering - KPRIET.
 - 📍 Based in Coimbatore, Tamil Nadu, India.
 - 💼 Open to professional opportunities.
 
